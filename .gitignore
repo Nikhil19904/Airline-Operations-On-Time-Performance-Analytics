@@ -1,0 +1,30 @@
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Excel temporary files
+*.bak
+
+# Power BI temporary files
+*.pbit
+
+# MySQL credentials and configuration
+.env
+.env.*
+!.env.example
+secrets.toml
+*.cnf
+
+# Database backups
+*.sql.gz
+*.bak
+
+# Private data
+Private/
+Credentials/
